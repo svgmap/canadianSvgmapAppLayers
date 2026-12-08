@@ -1,0 +1,14 @@
+mkdir -p .github/workflows
+cat << 'EOF' > .github/workflows/pr-check.yml
+name: PR Check
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "OK"
+EOF
